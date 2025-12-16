@@ -1,0 +1,16 @@
+﻿@{
+    ViewData["Title"] = "Xác thực OTP";
+}
+
+<h2>Xác thực OTP</h2>
+
+<form method="post" asp-action="XacThucOTP">
+    <label>Nhập mã OTP (6 số):</label><br />
+    <input type="text" name="otpNhap" required maxlength="6" />
+    <button type="submit">Xác nhận</button>
+</form>
+
+@if (ViewBag.ThongBao != null)
+{
+    <p style="color:red">@ViewBag.ThongBao</p>
+}

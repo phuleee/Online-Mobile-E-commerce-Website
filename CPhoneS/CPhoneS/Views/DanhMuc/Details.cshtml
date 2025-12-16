@@ -1,0 +1,31 @@
+﻿@model IEnumerable<CPhoneS.Models.SanPham>
+
+@{
+    ViewData["Title"] = "Chi tiết danh mục - " + ViewBag.DanhMuc.TenDm;
+}
+
+<h1>Danh mục: @ViewBag.DanhMuc.TenDm</h1>
+<p>@ViewBag.DanhMuc.MoTaDm</p>
+
+<div class="row">
+    @foreach (var sanPham in Model)
+    {
+        <div class="col-md-4">
+            <div class="card mb-4">
+                <img src="@sanPham.AnhSp" class="card-img-top" alt="Ảnh sản phẩm" />
+                <div class="card-body">
+                    <h5 class="card-title">@sanPham.TenSp</h5>
+                    <p class="card-text">@sanPham.MotaSp</p>
+                    <p class="card-text">Giá: @sanPham.GiaSp.ToString("C")</p>
+
+                    <a href="@Url.Action("Details", "SanPham", new { id = sanPham.MaSp })" class="btn btn-primary">Xem chi tiết</a>
+
+                    <form method="post" action="/Cart/AddToCart">
+                        <input type="hidden" name="productId" value="@sanPham.MaSp" />
+                        <button type="submit" class="btn btn-success mt-2">Thêm vào giỏ hàng</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    }
+</div>

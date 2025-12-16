@@ -1,0 +1,39 @@
+﻿@model CPhoneS.Models.SanPham
+
+@{
+    ViewData["Title"] = "Chi tiết sản phẩm";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="container mt-5 mb-5">
+    <div class="row">
+        <!-- Ảnh sản phẩm -->
+        <div class="col-md-6 text-center">
+            <img src="@Model.AnhSp" alt="@Model.TenSp" class="img-fluid rounded shadow" style="max-height: 400px; object-fit: contain;" />
+        </div>
+
+        <!-- Thông tin sản phẩm -->
+        <div class="col-md-6">
+            <h2 class="text-primary">@Model.TenSp</h2>
+            <h4 class="text-danger fw-bold mt-3">@Model.GiaSp.ToString("#,##0") VNĐ</h4>
+            <p class="mt-4">@Model.MotaSp</p>
+
+            <!-- Nút thêm vào giỏ hàng với số lượng tùy chỉnh -->
+            <form method="post" action="/Cart/AddToCart">
+                <input type="hidden" name="maSP" value="@Model.MaSp" />
+                <div class="form-group">
+                    <label for="quantity">Số lượng</label>
+                    <input type="number" id="quantity" name="quantity" min="1" max="5" value="1" class="form-control w-25" />
+                </div>
+                <button type="submit" class="btn btn-success mt-3 w-100">Thêm vào giỏ hàng</button>
+            </form>
+
+            <!-- Nút thêm vào giỏ hàng nhanh (luôn thêm 1 sản phẩm) -->
+            <form method="post" action="/Cart/AddToCart">
+                <input type="hidden" name="maSP" value="@Model.MaSp" />
+                <input type="hidden" name="quantity" value="1" />
+                <button type="submit" class="btn btn-outline-primary mt-3 w-100">Thêm nhanh 1 sản phẩm</button>
+            </form>
+        </div>
+    </div>
+</div>

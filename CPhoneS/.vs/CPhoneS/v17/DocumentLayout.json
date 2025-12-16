@@ -1,0 +1,988 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|e:\\onedrive\\desktop\\cphones\\cphones\\cphones\\cphones\\controllers\\tkcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|solutionrelative:cphones\\controllers\\tkcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|e:\\onedrive\\desktop\\cphones\\cphones\\cphones\\cphones\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|solutionrelative:cphones\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|e:\\onedrive\\desktop\\cphones\\cphones\\cphones\\cphones\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|solutionrelative:cphones\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|e:\\onedrive\\desktop\\cphones\\cphones\\cphones\\cphones\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|solutionrelative:cphones\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|e:\\onedrive\\desktop\\cphones\\cphones\\cphones\\cphones\\middlewares\\middlewares.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|solutionrelative:cphones\\middlewares\\middlewares.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|e:\\onedrive\\desktop\\cphones\\cphones\\cphones\\cphones\\views\\tk\\xacthucotp.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|solutionrelative:cphones\\views\\tk\\xacthucotp.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|e:\\onedrive\\desktop\\cphones\\cphones\\cphones\\cphones\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|solutionrelative:cphones\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|e:\\onedrive\\desktop\\cphones\\cphones\\cphones\\cphones\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|solutionrelative:cphones\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|e:\\onedrive\\desktop\\cphones\\cphones\\cphones\\cphones\\areas\\admin\\views\\admindanhmuc\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|solutionrelative:cphones\\areas\\admin\\views\\admindanhmuc\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|e:\\onedrive\\desktop\\cphones\\cphones\\cphones\\cphones\\areas\\admin\\views\\adminorder\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|solutionrelative:cphones\\areas\\admin\\views\\adminorder\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|e:\\onedrive\\desktop\\cphones\\cphones\\cphones\\cphones\\areas\\admin\\views\\adminorder\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|solutionrelative:cphones\\areas\\admin\\views\\adminorder\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|e:\\onedrive\\desktop\\cphones\\cphones\\cphones\\cphones\\controllers\\orderdetailscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|solutionrelative:cphones\\controllers\\orderdetailscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|e:\\onedrive\\desktop\\cphones\\cphones\\cphones\\cphones\\views\\orderdetails\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|solutionrelative:cphones\\views\\orderdetails\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|e:\\onedrive\\desktop\\cphones\\cphones\\cphones\\cphones\\areas\\admin\\controllers\\adminordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|solutionrelative:cphones\\areas\\admin\\controllers\\adminordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|e:\\onedrive\\desktop\\cphones\\cphones\\cphones\\cphones\\areas\\admin\\views\\adminorder\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|solutionrelative:cphones\\areas\\admin\\views\\adminorder\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|e:\\onedrive\\desktop\\cphones\\cphones\\cphones\\cphones\\areas\\admin\\views\\adminorder\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|solutionrelative:cphones\\areas\\admin\\views\\adminorder\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|e:\\onedrive\\desktop\\cphones\\cphones\\cphones\\cphones\\areas\\admin\\controllers\\adminkhachhangcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|solutionrelative:cphones\\areas\\admin\\controllers\\adminkhachhangcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|e:\\onedrive\\desktop\\cphones\\cphones\\cphones\\cphones\\areas\\admin\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|solutionrelative:cphones\\areas\\admin\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|e:\\onedrive\\desktop\\cphones\\cphones\\cphones\\cphones\\areas\\admin\\controllers\\adminsanphamcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|solutionrelative:cphones\\areas\\admin\\controllers\\adminsanphamcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|e:\\onedrive\\desktop\\cphones\\cphones\\cphones\\cphones\\areas\\admin\\controllers\\admindanhmuccontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|solutionrelative:cphones\\areas\\admin\\controllers\\admindanhmuccontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|e:\\onedrive\\desktop\\cphones\\cphones\\cphones\\cphones\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|solutionrelative:cphones\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|e:\\onedrive\\desktop\\cphones\\cphones\\cphones\\cphones\\controllers\\checkoutcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|solutionrelative:cphones\\controllers\\checkoutcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|e:\\onedrive\\desktop\\cphones\\cphones\\cphones\\cphones\\controllers\\danhmuccontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|solutionrelative:cphones\\controllers\\danhmuccontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|e:\\onedrive\\desktop\\cphones\\cphones\\cphones\\cphones\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|solutionrelative:cphones\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|e:\\onedrive\\desktop\\cphones\\cphones\\cphones\\cphones\\controllers\\sanphamcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|solutionrelative:cphones\\controllers\\sanphamcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|e:\\onedrive\\desktop\\cphones\\cphones\\cphones\\cphones\\models\\orderdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|solutionrelative:cphones\\models\\orderdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|e:\\onedrive\\desktop\\cphones\\cphones\\cphones\\cphones\\views\\checkout\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|solutionrelative:cphones\\views\\checkout\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|e:\\onedrive\\desktop\\cphones\\cphones\\cphones\\cphones\\viewmodel\\checkoutviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|solutionrelative:cphones\\viewmodel\\checkoutviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|e:\\onedrive\\desktop\\cphones\\cphones\\cphones\\cphones\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|solutionrelative:cphones\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|e:\\onedrive\\desktop\\cphones\\cphones\\cphones\\cphones\\models\\cartitemviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|solutionrelative:cphones\\models\\cartitemviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|e:\\onedrive\\desktop\\cphones\\cphones\\cphones\\cphones\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|solutionrelative:cphones\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|e:\\onedrive\\desktop\\cphones\\cphones\\cphones\\cphones\\views\\cart\\editcart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|solutionrelative:cphones\\views\\cart\\editcart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|e:\\onedrive\\desktop\\cphones\\cphones\\cphones\\cphones\\models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|solutionrelative:cphones\\models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|e:\\onedrive\\desktop\\cphones\\cphones\\cphones\\cphones\\areas\\admin\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|solutionrelative:cphones\\areas\\admin\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|e:\\onedrive\\desktop\\cphones\\cphones\\cphones\\cphones\\views\\sanpham\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|solutionrelative:cphones\\views\\sanpham\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|e:\\onedrive\\desktop\\cphones\\cphones\\cphones\\cphones\\areas\\admin\\views\\adminkhachhang\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|solutionrelative:cphones\\areas\\admin\\views\\adminkhachhang\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|e:\\onedrive\\desktop\\cphones\\cphones\\cphones\\cphones\\areas\\admin\\views\\adminkhachhang\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|solutionrelative:cphones\\areas\\admin\\views\\adminkhachhang\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|e:\\onedrive\\desktop\\cphones\\cphones\\cphones\\cphones\\areas\\admin\\views\\adminkhachhang\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|solutionrelative:cphones\\areas\\admin\\views\\adminkhachhang\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|e:\\onedrive\\desktop\\cphones\\cphones\\cphones\\cphones\\areas\\admin\\views\\adminkhachhang\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|solutionrelative:cphones\\areas\\admin\\views\\adminkhachhang\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|e:\\onedrive\\desktop\\cphones\\cphones\\cphones\\cphones\\areas\\admin\\views\\adminsanpham\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|solutionrelative:cphones\\areas\\admin\\views\\adminsanpham\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|e:\\onedrive\\desktop\\cphones\\cphones\\cphones\\cphones\\areas\\admin\\views\\adminsanpham\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|solutionrelative:cphones\\areas\\admin\\views\\adminsanpham\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|e:\\onedrive\\desktop\\cphones\\cphones\\cphones\\cphones\\areas\\admin\\views\\adminsanpham\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|solutionrelative:cphones\\areas\\admin\\views\\adminsanpham\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|e:\\onedrive\\desktop\\cphones\\cphones\\cphones\\cphones\\areas\\admin\\views\\adminsanpham\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|solutionrelative:cphones\\areas\\admin\\views\\adminsanpham\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|e:\\onedrive\\desktop\\cphones\\cphones\\cphones\\cphones\\areas\\admin\\views\\adminkhachhang\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|solutionrelative:cphones\\areas\\admin\\views\\adminkhachhang\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|e:\\onedrive\\desktop\\cphones\\cphones\\cphones\\cphones\\models\\sanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|solutionrelative:cphones\\models\\sanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|e:\\onedrive\\desktop\\cphones\\cphones\\cphones\\cphones\\areas\\admin\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|solutionrelative:cphones\\areas\\admin\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|e:\\onedrive\\desktop\\cphones\\cphones\\cphones\\cphones\\views\\sanpham\\search.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|solutionrelative:cphones\\views\\sanpham\\search.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|e:\\onedrive\\desktop\\cphones\\cphones\\cphones\\cphones\\views\\danhmuc\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|solutionrelative:cphones\\views\\danhmuc\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|e:\\onedrive\\desktop\\cphones\\cphones\\cphones\\cphones\\models\\cphonescontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|solutionrelative:cphones\\models\\cphonescontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|e:\\onedrive\\desktop\\cphones\\cphones\\cphones\\cphones\\models\\tkmk.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|solutionrelative:cphones\\models\\tkmk.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|e:\\onedrive\\desktop\\cphones\\cphones\\cphones\\cphones\\models\\khachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|solutionrelative:cphones\\models\\khachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|e:\\onedrive\\desktop\\cphones\\cphones\\cphones\\cphones\\models\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|solutionrelative:cphones\\models\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|e:\\onedrive\\desktop\\cphones\\cphones\\cphones\\cphones\\areas\\admin\\views\\adminsanpham\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|solutionrelative:cphones\\areas\\admin\\views\\adminsanpham\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\macon\\AppData\\Local\\Temp\\.vsdbgsrc\\15b7bf590b0f5c18aa7fefdac94c5f46567cd9eb\\Areas_Admin_Views_Shared__Layout_cshtml.g.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|e:\\onedrive\\desktop\\cphones\\cphones\\cphones\\cphones\\views\\tk\\dangnhap.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|solutionrelative:cphones\\views\\tk\\dangnhap.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|e:\\onedrive\\desktop\\cphones\\cphones\\cphones\\cphones\\sessionextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|solutionrelative:cphones\\sessionextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|e:\\onedrive\\desktop\\cphones\\cphones\\cphones\\cphones\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|solutionrelative:cphones\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|e:\\onedrive\\desktop\\cphones\\cphones\\cphones\\cphones\\views\\sanpham\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|solutionrelative:cphones\\views\\sanpham\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|e:\\onedrive\\desktop\\cphones\\cphones\\cphones\\cphones\\models\\chitietdonhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|solutionrelative:cphones\\models\\chitietdonhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|e:\\onedrive\\desktop\\cphones\\cphones\\cphones\\cphones\\models\\giohang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81376A94-F6DE-4A83-B6E7-B8DDB28498FC}|CPhoneS\\CPhoneS.csproj|solutionrelative:cphones\\models\\giohang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "Areas_Admin_Views_Shared__Layout_cshtml.g.cs",
+              "DocumentMoniker": "C:\\Users\\macon\\AppData\\Local\\Temp\\.vsdbgsrc\\15b7bf590b0f5c18aa7fefdac94c5f46567cd9eb\\Areas_Admin_Views_Shared__Layout_cshtml.g.cs",
+              "ToolTip": "C:\\Users\\macon\\AppData\\Local\\Temp\\.vsdbgsrc\\15b7bf590b0f5c18aa7fefdac94c5f46567cd9eb\\Areas_Admin_Views_Shared__Layout_cshtml.g.cs",
+              "ViewState": "AgIAAMABAAAAAAAAAAAAAMwBAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T19:09:51.817Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "CPhoneS\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "CPhoneS\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAADYAAAAAAAAAAAAAAC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-06-07T18:49:54.963Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "CPhoneS\\Properties\\launchSettings.json",
+              "ToolTip": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Properties\\launchSettings.json",
+              "RelativeToolTip": "CPhoneS\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-16T06:41:53.725Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Areas\\Admin\\Views\\AdminOrder\\Details.cshtml",
+              "RelativeDocumentMoniker": "CPhoneS\\Areas\\Admin\\Views\\AdminOrder\\Details.cshtml",
+              "ToolTip": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Areas\\Admin\\Views\\AdminOrder\\Details.cshtml",
+              "RelativeToolTip": "CPhoneS\\Areas\\Admin\\Views\\AdminOrder\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-20T06:31:20.394Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Views\\OrderDetails\\Index.cshtml",
+              "RelativeDocumentMoniker": "CPhoneS\\Views\\OrderDetails\\Index.cshtml",
+              "ToolTip": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Views\\OrderDetails\\Index.cshtml",
+              "RelativeToolTip": "CPhoneS\\Views\\OrderDetails\\Index.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABYAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-20T05:52:26.379Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TkController.cs",
+              "DocumentMoniker": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Controllers\\TkController.cs",
+              "RelativeDocumentMoniker": "CPhoneS\\Controllers\\TkController.cs",
+              "ToolTip": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Controllers\\TkController.cs",
+              "RelativeToolTip": "CPhoneS\\Controllers\\TkController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD0AAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-22T16:32:05.013Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Startup.cs",
+              "DocumentMoniker": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Startup.cs",
+              "RelativeDocumentMoniker": "CPhoneS\\Startup.cs",
+              "ToolTip": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Startup.cs",
+              "RelativeToolTip": "CPhoneS\\Startup.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAIwE8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T17:27:14.506Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Program.cs",
+              "RelativeDocumentMoniker": "CPhoneS\\Program.cs",
+              "ToolTip": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Program.cs",
+              "RelativeToolTip": "CPhoneS\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T17:26:15.007Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "XacThucOTP.cshtml",
+              "DocumentMoniker": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Views\\Tk\\XacThucOTP.cshtml",
+              "RelativeDocumentMoniker": "CPhoneS\\Views\\Tk\\XacThucOTP.cshtml",
+              "ToolTip": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Views\\Tk\\XacThucOTP.cshtml",
+              "RelativeToolTip": "CPhoneS\\Views\\Tk\\XacThucOTP.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-15T16:53:28.725Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Middlewares.cs",
+              "DocumentMoniker": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Middlewares\\Middlewares.cs",
+              "RelativeDocumentMoniker": "CPhoneS\\Middlewares\\Middlewares.cs",
+              "ToolTip": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Middlewares\\Middlewares.cs",
+              "RelativeToolTip": "CPhoneS\\Middlewares\\Middlewares.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T17:25:00.006Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "OrderDetailsController.cs",
+              "DocumentMoniker": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Controllers\\OrderDetailsController.cs",
+              "RelativeDocumentMoniker": "CPhoneS\\Controllers\\OrderDetailsController.cs",
+              "ToolTip": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Controllers\\OrderDetailsController.cs",
+              "RelativeToolTip": "CPhoneS\\Controllers\\OrderDetailsController.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAiwDAAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-20T05:50:59.424Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "CPhoneS\\Models\\ErrorViewModel.cs",
+              "ToolTip": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "CPhoneS\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-02T02:08:48.749Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Views\\SanPham\\Index.cshtml",
+              "RelativeDocumentMoniker": "CPhoneS\\Views\\SanPham\\Index.cshtml",
+              "ToolTip": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Views\\SanPham\\Index.cshtml",
+              "RelativeToolTip": "CPhoneS\\Views\\SanPham\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-24T08:56:17.29Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "CartController.cs",
+              "DocumentMoniker": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Controllers\\CartController.cs",
+              "RelativeDocumentMoniker": "CPhoneS\\Controllers\\CartController.cs",
+              "ToolTip": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Controllers\\CartController.cs",
+              "RelativeToolTip": "CPhoneS\\Controllers\\CartController.cs",
+              "ViewState": "AgIAALYAAAAAAAAAAAA3wFgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-24T05:07:34.526Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "CheckoutController.cs",
+              "DocumentMoniker": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Controllers\\CheckoutController.cs",
+              "RelativeDocumentMoniker": "CPhoneS\\Controllers\\CheckoutController.cs",
+              "ToolTip": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Controllers\\CheckoutController.cs",
+              "RelativeToolTip": "CPhoneS\\Controllers\\CheckoutController.cs",
+              "ViewState": "AgIAAJEAAAAAAAAAAAAiwJwAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T16:22:34.612Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "CPhoneS\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "CPhoneS\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAHgAAAAAAAAAAAAAAA4AAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-06-07T19:15:15.029Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "CPhoneS\\Views\\Home\\Index.cshtml",
+              "ToolTip": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "CPhoneS\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAADkAAAAAAAAAAAAAAAsAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-24T07:14:22.566Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "AdminDanhMucController.cs",
+              "DocumentMoniker": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Areas\\Admin\\Controllers\\AdminDanhMucController.cs",
+              "RelativeDocumentMoniker": "CPhoneS\\Areas\\Admin\\Controllers\\AdminDanhMucController.cs",
+              "ToolTip": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Areas\\Admin\\Controllers\\AdminDanhMucController.cs",
+              "RelativeToolTip": "CPhoneS\\Areas\\Admin\\Controllers\\AdminDanhMucController.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAkwEcAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-07T19:21:02.81Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Areas\\Admin\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "CPhoneS\\Areas\\Admin\\Controllers\\AccountController.cs",
+              "ToolTip": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Areas\\Admin\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "CPhoneS\\Areas\\Admin\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAgwGMAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-07T19:20:57.093Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Areas\\Admin\\Views\\AdminKhachHang\\Delete.cshtml",
+              "RelativeDocumentMoniker": "CPhoneS\\Areas\\Admin\\Views\\AdminKhachHang\\Delete.cshtml",
+              "ToolTip": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Areas\\Admin\\Views\\AdminKhachHang\\Delete.cshtml",
+              "RelativeToolTip": "CPhoneS\\Areas\\Admin\\Views\\AdminKhachHang\\Delete.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-23T20:47:58.214Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Areas\\Admin\\Views\\AdminKhachHang\\Details.cshtml",
+              "RelativeDocumentMoniker": "CPhoneS\\Areas\\Admin\\Views\\AdminKhachHang\\Details.cshtml",
+              "ToolTip": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Areas\\Admin\\Views\\AdminKhachHang\\Details.cshtml",
+              "RelativeToolTip": "CPhoneS\\Areas\\Admin\\Views\\AdminKhachHang\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-23T20:47:46.181Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Areas\\Admin\\Views\\AdminKhachHang\\Edit.cshtml",
+              "RelativeDocumentMoniker": "CPhoneS\\Areas\\Admin\\Views\\AdminKhachHang\\Edit.cshtml",
+              "ToolTip": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Areas\\Admin\\Views\\AdminKhachHang\\Edit.cshtml",
+              "RelativeToolTip": "CPhoneS\\Areas\\Admin\\Views\\AdminKhachHang\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-23T20:31:21.827Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Areas\\Admin\\Views\\AdminKhachHang\\Index.cshtml",
+              "RelativeDocumentMoniker": "CPhoneS\\Areas\\Admin\\Views\\AdminKhachHang\\Index.cshtml",
+              "ToolTip": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Areas\\Admin\\Views\\AdminKhachHang\\Index.cshtml",
+              "RelativeToolTip": "CPhoneS\\Areas\\Admin\\Views\\AdminKhachHang\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-23T20:19:07.973Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AdminKhachHangController.cs",
+              "DocumentMoniker": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Areas\\Admin\\Controllers\\AdminKhachHangController.cs",
+              "RelativeDocumentMoniker": "CPhoneS\\Areas\\Admin\\Controllers\\AdminKhachHangController.cs",
+              "ToolTip": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Areas\\Admin\\Controllers\\AdminKhachHangController.cs",
+              "RelativeToolTip": "CPhoneS\\Areas\\Admin\\Controllers\\AdminKhachHangController.cs",
+              "ViewState": "AgIAAHoAAAAAAAAAAAAcwIwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T20:07:50.392Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Areas\\Admin\\Views\\AdminSanPham\\Delete.cshtml",
+              "RelativeDocumentMoniker": "CPhoneS\\Areas\\Admin\\Views\\AdminSanPham\\Delete.cshtml",
+              "ToolTip": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Areas\\Admin\\Views\\AdminSanPham\\Delete.cshtml",
+              "RelativeToolTip": "CPhoneS\\Areas\\Admin\\Views\\AdminSanPham\\Delete.cshtml",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAADEAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-23T20:42:50.31Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Areas\\Admin\\Views\\AdminSanPham\\Edit.cshtml",
+              "RelativeDocumentMoniker": "CPhoneS\\Areas\\Admin\\Views\\AdminSanPham\\Edit.cshtml",
+              "ToolTip": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Areas\\Admin\\Views\\AdminSanPham\\Edit.cshtml",
+              "RelativeToolTip": "CPhoneS\\Areas\\Admin\\Views\\AdminSanPham\\Edit.cshtml",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAADwAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-23T20:43:16.194Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Areas\\Admin\\Views\\AdminSanPham\\Index.cshtml",
+              "RelativeDocumentMoniker": "CPhoneS\\Areas\\Admin\\Views\\AdminSanPham\\Index.cshtml",
+              "ToolTip": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Areas\\Admin\\Views\\AdminSanPham\\Index.cshtml",
+              "RelativeToolTip": "CPhoneS\\Areas\\Admin\\Views\\AdminSanPham\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADAAAABtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-23T20:41:44.904Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AdminSanPhamController.cs",
+              "DocumentMoniker": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Areas\\Admin\\Controllers\\AdminSanPhamController.cs",
+              "RelativeDocumentMoniker": "CPhoneS\\Areas\\Admin\\Controllers\\AdminSanPhamController.cs",
+              "ToolTip": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Areas\\Admin\\Controllers\\AdminSanPhamController.cs",
+              "RelativeToolTip": "CPhoneS\\Areas\\Admin\\Controllers\\AdminSanPhamController.cs",
+              "ViewState": "AgIAALoAAAAAAAAAAAAwwLsAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T20:53:42.192Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Areas\\Admin\\Views\\AdminSanPham\\Create.cshtml",
+              "RelativeDocumentMoniker": "CPhoneS\\Areas\\Admin\\Views\\AdminSanPham\\Create.cshtml",
+              "ToolTip": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Areas\\Admin\\Views\\AdminSanPham\\Create.cshtml",
+              "RelativeToolTip": "CPhoneS\\Areas\\Admin\\Views\\AdminSanPham\\Create.cshtml",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAACwAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-23T20:42:37.324Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Areas\\Admin\\Views\\AdminKhachHang\\Create.cshtml",
+              "RelativeDocumentMoniker": "CPhoneS\\Areas\\Admin\\Views\\AdminKhachHang\\Create.cshtml",
+              "ToolTip": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Areas\\Admin\\Views\\AdminKhachHang\\Create.cshtml",
+              "RelativeToolTip": "CPhoneS\\Areas\\Admin\\Views\\AdminKhachHang\\Create.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAAAAAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-23T20:47:08.147Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "SanPham.cs",
+              "DocumentMoniker": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Models\\SanPham.cs",
+              "RelativeDocumentMoniker": "CPhoneS\\Models\\SanPham.cs",
+              "ToolTip": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Models\\SanPham.cs",
+              "RelativeToolTip": "CPhoneS\\Models\\SanPham.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T21:12:18.942Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "SanPhamController.cs",
+              "DocumentMoniker": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Controllers\\SanPhamController.cs",
+              "RelativeDocumentMoniker": "CPhoneS\\Controllers\\SanPhamController.cs",
+              "ToolTip": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Controllers\\SanPhamController.cs",
+              "RelativeToolTip": "CPhoneS\\Controllers\\SanPhamController.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAIwD8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T11:19:11.149Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AdminOrderController.cs",
+              "DocumentMoniker": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Areas\\Admin\\Controllers\\AdminOrderController.cs",
+              "RelativeDocumentMoniker": "CPhoneS\\Areas\\Admin\\Controllers\\AdminOrderController.cs",
+              "ToolTip": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Areas\\Admin\\Controllers\\AdminOrderController.cs",
+              "RelativeToolTip": "CPhoneS\\Areas\\Admin\\Controllers\\AdminOrderController.cs",
+              "ViewState": "AgIAAIoAAAAAAAAAAAAiwJsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T21:22:41.277Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Areas\\Admin\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "CPhoneS\\Areas\\Admin\\Views\\Home\\Index.cshtml",
+              "ToolTip": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Areas\\Admin\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "CPhoneS\\Areas\\Admin\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-23T19:04:46.111Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "DanhMucController.cs",
+              "DocumentMoniker": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Controllers\\DanhMucController.cs",
+              "RelativeDocumentMoniker": "CPhoneS\\Controllers\\DanhMucController.cs",
+              "ToolTip": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Controllers\\DanhMucController.cs",
+              "RelativeToolTip": "CPhoneS\\Controllers\\DanhMucController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-24T04:30:56.941Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "Search.cshtml",
+              "DocumentMoniker": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Views\\SanPham\\Search.cshtml",
+              "RelativeDocumentMoniker": "CPhoneS\\Views\\SanPham\\Search.cshtml",
+              "ToolTip": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Views\\SanPham\\Search.cshtml",
+              "RelativeToolTip": "CPhoneS\\Views\\SanPham\\Search.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABQAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-24T06:55:05.194Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Views\\DanhMuc\\Details.cshtml",
+              "RelativeDocumentMoniker": "CPhoneS\\Views\\DanhMuc\\Details.cshtml",
+              "ToolTip": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Views\\DanhMuc\\Details.cshtml",
+              "RelativeToolTip": "CPhoneS\\Views\\DanhMuc\\Details.cshtml",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAIwBcAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-24T04:33:01.834Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "CPhoneS\\Controllers\\HomeController.cs",
+              "ToolTip": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "CPhoneS\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-24T04:48:51.046Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "OrderDetails.cs",
+              "DocumentMoniker": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Models\\OrderDetails.cs",
+              "RelativeDocumentMoniker": "CPhoneS\\Models\\OrderDetails.cs",
+              "ToolTip": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Models\\OrderDetails.cs",
+              "RelativeToolTip": "CPhoneS\\Models\\OrderDetails.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T21:17:51.471Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "CartItem.cs",
+              "DocumentMoniker": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Models\\CartItem.cs",
+              "RelativeDocumentMoniker": "CPhoneS\\Models\\CartItem.cs",
+              "ToolTip": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Models\\CartItem.cs",
+              "RelativeToolTip": "CPhoneS\\Models\\CartItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-22T21:45:01.642Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Areas\\Admin\\Views\\AdminOrder\\Index.cshtml",
+              "RelativeDocumentMoniker": "CPhoneS\\Areas\\Admin\\Views\\AdminOrder\\Index.cshtml",
+              "ToolTip": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Areas\\Admin\\Views\\AdminOrder\\Index.cshtml",
+              "RelativeToolTip": "CPhoneS\\Areas\\Admin\\Views\\AdminOrder\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAE8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-23T21:24:36.033Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Areas\\Admin\\Views\\AdminOrder\\Edit.cshtml",
+              "RelativeDocumentMoniker": "CPhoneS\\Areas\\Admin\\Views\\AdminOrder\\Edit.cshtml",
+              "ToolTip": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Areas\\Admin\\Views\\AdminOrder\\Edit.cshtml",
+              "RelativeToolTip": "CPhoneS\\Areas\\Admin\\Views\\AdminOrder\\Edit.cshtml",
+              "ViewState": "AgIAABYAAAAAAAAAAAAAAAwAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-23T21:25:11.108Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "delete.cshtml",
+              "DocumentMoniker": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Areas\\Admin\\Views\\AdminOrder\\delete.cshtml",
+              "RelativeDocumentMoniker": "CPhoneS\\Areas\\Admin\\Views\\AdminOrder\\delete.cshtml",
+              "ToolTip": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Areas\\Admin\\Views\\AdminOrder\\delete.cshtml",
+              "RelativeToolTip": "CPhoneS\\Areas\\Admin\\Views\\AdminOrder\\delete.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-23T21:25:57.776Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "KhachHang.cs",
+              "DocumentMoniker": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Models\\KhachHang.cs",
+              "RelativeDocumentMoniker": "CPhoneS\\Models\\KhachHang.cs",
+              "ToolTip": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Models\\KhachHang.cs",
+              "RelativeToolTip": "CPhoneS\\Models\\KhachHang.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T21:01:53.409Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Areas\\Admin\\Views\\AdminSanPham\\Details.cshtml",
+              "RelativeDocumentMoniker": "CPhoneS\\Areas\\Admin\\Views\\AdminSanPham\\Details.cshtml",
+              "ToolTip": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Areas\\Admin\\Views\\AdminSanPham\\Details.cshtml",
+              "RelativeToolTip": "CPhoneS\\Areas\\Admin\\Views\\AdminSanPham\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-23T20:43:01.006Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Areas\\Admin\\Views\\AdminDanhMuc\\Index.cshtml",
+              "RelativeDocumentMoniker": "CPhoneS\\Areas\\Admin\\Views\\AdminDanhMuc\\Index.cshtml",
+              "ToolTip": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Areas\\Admin\\Views\\AdminDanhMuc\\Index.cshtml",
+              "RelativeToolTip": "CPhoneS\\Areas\\Admin\\Views\\AdminDanhMuc\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-23T20:27:16.743Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "Tkmk.cs",
+              "DocumentMoniker": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Models\\Tkmk.cs",
+              "RelativeDocumentMoniker": "CPhoneS\\Models\\Tkmk.cs",
+              "ToolTip": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Models\\Tkmk.cs",
+              "RelativeToolTip": "CPhoneS\\Models\\Tkmk.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T20:13:54.156Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "CheckoutViewModel.cs",
+              "DocumentMoniker": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\ViewModel\\CheckoutViewModel.cs",
+              "RelativeDocumentMoniker": "CPhoneS\\ViewModel\\CheckoutViewModel.cs",
+              "ToolTip": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\ViewModel\\CheckoutViewModel.cs",
+              "RelativeToolTip": "CPhoneS\\ViewModel\\CheckoutViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T16:21:14.053Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "Account.cs",
+              "DocumentMoniker": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Models\\Account.cs",
+              "RelativeDocumentMoniker": "CPhoneS\\Models\\Account.cs",
+              "ToolTip": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Models\\Account.cs",
+              "RelativeToolTip": "CPhoneS\\Models\\Account.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T16:12:04.294Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "EditCart.cshtml",
+              "DocumentMoniker": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Views\\Cart\\EditCart.cshtml",
+              "RelativeDocumentMoniker": "CPhoneS\\Views\\Cart\\EditCart.cshtml",
+              "ToolTip": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Views\\Cart\\EditCart.cshtml",
+              "RelativeToolTip": "CPhoneS\\Views\\Cart\\EditCart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-23T14:24:08.45Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "ChiTietDonHang.cs",
+              "DocumentMoniker": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Models\\ChiTietDonHang.cs",
+              "RelativeDocumentMoniker": "CPhoneS\\Models\\ChiTietDonHang.cs",
+              "ToolTip": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Models\\ChiTietDonHang.cs",
+              "RelativeToolTip": "CPhoneS\\Models\\ChiTietDonHang.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T08:41:24.97Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Views\\Checkout\\Index.cshtml",
+              "RelativeDocumentMoniker": "CPhoneS\\Views\\Checkout\\Index.cshtml",
+              "ToolTip": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Views\\Checkout\\Index.cshtml",
+              "RelativeToolTip": "CPhoneS\\Views\\Checkout\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-23T16:26:28.411Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "CPhoneSContext.cs",
+              "DocumentMoniker": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Models\\CPhoneSContext.cs",
+              "RelativeDocumentMoniker": "CPhoneS\\Models\\CPhoneSContext.cs",
+              "ToolTip": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Models\\CPhoneSContext.cs",
+              "RelativeToolTip": "CPhoneS\\Models\\CPhoneSContext.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAmwBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-22T23:59:12.446Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "GioHang.cs",
+              "DocumentMoniker": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Models\\GioHang.cs",
+              "RelativeDocumentMoniker": "CPhoneS\\Models\\GioHang.cs",
+              "ToolTip": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Models\\GioHang.cs",
+              "RelativeToolTip": "CPhoneS\\Models\\GioHang.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAqwAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-22T23:58:35.599Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "SessionExtensions.cs",
+              "DocumentMoniker": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\SessionExtensions.cs",
+              "RelativeDocumentMoniker": "CPhoneS\\SessionExtensions.cs",
+              "ToolTip": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\SessionExtensions.cs",
+              "RelativeToolTip": "CPhoneS\\SessionExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-22T22:08:34.361Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "CartItemViewModel.cs",
+              "DocumentMoniker": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Models\\CartItemViewModel.cs",
+              "RelativeDocumentMoniker": "CPhoneS\\Models\\CartItemViewModel.cs",
+              "ToolTip": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Models\\CartItemViewModel.cs",
+              "RelativeToolTip": "CPhoneS\\Models\\CartItemViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-22T21:58:13.388Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Views\\Cart\\Index.cshtml",
+              "RelativeDocumentMoniker": "CPhoneS\\Views\\Cart\\Index.cshtml",
+              "ToolTip": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Views\\Cart\\Index.cshtml",
+              "RelativeToolTip": "CPhoneS\\Views\\Cart\\Index.cshtml",
+              "ViewState": "AgIAADMAAAAAAAAAAAAAAEAAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-22T21:48:26.638Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "DangNhap.cshtml",
+              "DocumentMoniker": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Views\\Tk\\DangNhap.cshtml",
+              "RelativeDocumentMoniker": "CPhoneS\\Views\\Tk\\DangNhap.cshtml",
+              "ToolTip": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Views\\Tk\\DangNhap.cshtml",
+              "RelativeToolTip": "CPhoneS\\Views\\Tk\\DangNhap.cshtml",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAuwEMAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-22T16:37:36.853Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\appsettings.json",
+              "RelativeDocumentMoniker": "CPhoneS\\appsettings.json",
+              "ToolTip": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\appsettings.json",
+              "RelativeToolTip": "CPhoneS\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-04-22T16:04:21.971Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Views\\SanPham\\Details.cshtml",
+              "RelativeDocumentMoniker": "CPhoneS\\Views\\SanPham\\Details.cshtml",
+              "ToolTip": "E:\\onedrive\\Desktop\\CPhoneS\\CPhoneS\\CPhoneS\\CPhoneS\\Views\\SanPham\\Details.cshtml",
+              "RelativeToolTip": "CPhoneS\\Views\\SanPham\\Details.cshtml",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAIwBUAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-06-07T19:22:19.919Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

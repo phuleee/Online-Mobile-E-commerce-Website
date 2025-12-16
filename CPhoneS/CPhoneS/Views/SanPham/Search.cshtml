@@ -1,0 +1,50 @@
+﻿@model List<CPhoneS.Models.SanPham>
+
+<h2 class="mt-4 text-primary">Kết quả tìm kiếm</h2>
+
+@if (!Model.Any())
+{
+    <p class="text-muted">Không tìm thấy sản phẩm nào phù hợp.</p>
+}
+else
+{
+    <div class="position-relative">
+        <button class="btn btn-outline-secondary position-absolute top-50 start-0 translate-middle-y z-3" onclick="scrollCarousel('search', -1)">
+            <i class="fas fa-chevron-left"></i>
+        </button>
+        <div id="carousel-search" class="d-flex overflow-hidden" style="scroll-behavior: smooth;">
+            @foreach (var item in Model)
+            {
+                <div class="card me-4 flex-shrink-0" style="width: 280px; height: 470px;">
+                    <!-- Sửa đường dẫn ảnh ở đây -->
+                    <img src="@item.AnhSp" class="card-img-top" style="height: 250px; object-fit: cover;" />
+                    <div class="card-body text-center d-flex flex-column">
+                        <h6 class="card-title">
+                            <a asp-action="Details" asp-route-id="@item.MaSp" asp-controller="SanPham" class="text-decoration-none">@item.TenSp</a>
+                        </h6>
+                        <p class="text-danger fw-bold">@item.GiaSp.ToString("#,##0") VNĐ</p>
+                        <a class="btn btn-outline-primary mt-auto" asp-controller="SanPham" asp-action="Details" asp-route-id="@item.MaSp">Xem chi tiết</a>
+                        <form asp-action="AddToCart" asp-controller="Cart" method="post" class="mt-2">
+                            <input type="hidden" name="maSP" value="@item.MaSp" />
+                            <input type="hidden" name="quantity" value="1" />
+                            <button type="submit" class="btn btn-success w-100">Thêm vào giỏ hàng</button>
+                        </form>
+                    </div>
+                </div>
+            }
+        </div>
+        <button class="btn btn-outline-secondary position-absolute top-50 end-0 translate-middle-y z-3" onclick="scrollCarousel('search', 1)">
+            <i class="fas fa-chevron-right"></i>
+        </button>
+    </div>
+}
+
+@section Scripts {
+    <script>
+        function scrollCarousel(id, direction) {
+            const container = document.getElementById("carousel-" + id);
+            const itemWidth = 280 + 40; // card width + margin
+            container.scrollBy({ left: direction * itemWidth, behavior: 'smooth' });
+        }
+    </script>
+}

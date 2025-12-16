@@ -1,0 +1,79 @@
+﻿<table class="table table-bordered align-middle text-center" style="background-color: #fff; color: #000; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">
+    <thead style="background-color: #007bff; color: #fff;">
+        <tr>
+            <th style="width: 5%;">#</th>
+            <th style="width: 25%; text-align: left;">Người dùng</th>
+            <th style="width: 15%;">Ngày đặt</th>
+            <th style="width: 30%;">Trạng thái</th>
+            <th style="width: 15%;">Thao tác</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var order in Model)
+        {
+            <tr style="border-bottom: 1px solid #ddd;">
+                <td>@order.OrderDetailId</td>
+                <td class="text-start">
+                    <strong>@order.UserName</strong><br />
+                    <small class="text-muted">@order.UserPhone</small>
+                </td>
+                <td>@order.OrderDate.ToString("dd/MM/yyyy")</td>
+                <td>
+                    <form asp-action="UpdateStatus" asp-controller="AdminOrder" asp-area="Admin" method="post" class="d-flex justify-content-center gap-2">
+                        <input type="hidden" name="id" value="@order.OrderDetailId" />
+                        <select name="status" class="form-select form-select-sm" style="max-width: 150px; color: #000;">
+                            <option value="Chờ xử lý" selected="@(order.Status == "Chờ xử lý" ? "selected" : null)">Chờ xử lý</option>
+                            <option value="Đã xử lý" selected="@(order.Status == "Đã xử lý" ? "selected" : null)">Đã xử lý</option>
+                            <option value="Đã huỷ" selected="@(order.Status == "Đã huỷ" ? "selected" : null)">Đã huỷ</option>
+                        </select>
+                        <button type="submit" class="btn btn-sm btn-success" title="Cập nhật trạng thái">
+                            <i class="bi bi-check-lg"></i>
+                        </button>
+                    </form>
+                </td>
+                <td>
+                    <a asp-action="Details" asp-route-id="@order.OrderDetailId" class="btn btn-sm btn-info" title="Xem chi tiết">
+                        <i class="bi bi-info-circle"></i> Chi tiết
+                    </a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+<style>
+    /* Nền trắng cho body table */
+    table {
+        background-color: white !important;
+        color: black !important;
+    }
+
+    /* Header màu xanh chuẩn bootstrap */
+    thead {
+        background-color: #007bff !important;
+        color: white !important;
+    }
+
+    /* Border và padding rõ */
+    td, th {
+        border: 1px solid #ddd !important;
+        padding: 10px 12px !important;
+    }
+
+    /* Hover màu sáng */
+    tbody tr:hover {
+        background-color: #f1f5f9;
+    }
+
+    /* Style nút */
+    button.btn-success:hover {
+        background-color: #218838cc;
+        color: white;
+    }
+
+    a.btn-info:hover {
+        background-color: #0c63e4cc;
+        color: white;
+        text-decoration: none;
+    }
+</style>

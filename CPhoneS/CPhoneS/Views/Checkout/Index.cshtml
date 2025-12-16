@@ -1,0 +1,60 @@
+﻿@model CPhoneS.ViewModel.CheckoutViewModel
+
+<h2>Xác nhận thanh toán</h2>
+
+<div>
+    <h4>Thông tin người nhận</h4>
+    <p><strong>Họ tên:</strong> @Model.TenNguoiDung</p>
+    <p><strong>SĐT:</strong> @Model.SoDienThoai</p>
+    <p><strong>Địa chỉ:</strong> @Model.DiaChi</p>
+</div>
+
+<hr />
+
+<h4>Giỏ hàng</h4>
+<table class="table">
+    <thead>
+        <tr>
+            <th>Sản phẩm</th>
+            <th>Giá</th>
+            <th>Số lượng</th>
+            <th>Thành tiền</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model.CartItems)
+        {
+            <tr>
+                <td>@item.Product.TenSp</td>
+                <td>@item.Product.GiaSp.ToString("N0", System.Globalization.CultureInfo.InvariantCulture) VNĐ</td>
+                <td>@item.Quantity</td>
+                <td>@(item.TotalPrice.ToString("N0", System.Globalization.CultureInfo.InvariantCulture)) VNĐ</td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+<p>
+    <strong>Tổng cộng:</strong>
+    @Model.CartItems.Sum(i => i.TotalPrice).ToString("N0", System.Globalization.CultureInfo.InvariantCulture) VNĐ
+</p>
+
+
+<form method="post" asp-action="PlaceOrder">
+    <input type="hidden" name="selectedProducts" value="@string.Join(",", Model.CartItems.Select(ci => ci.Product.MaSp))" />
+
+    <div class="form-group">
+        <label for="shippingAddress">Địa chỉ nhận hàng chi tiết:</label>
+        <textarea class="form-control" name="shippingAddress" id="shippingAddress" required placeholder="Nhập địa chỉ nhận hàng..."></textarea>
+    </div>
+
+    @if (TempData["ThongBaoo"] != null)
+    {
+        <div class="alert alert-danger mt-2">@TempData["ThongBaoo"]</div>
+    }
+
+    <button type="submit" class="btn btn-primary mt-2">Thanh toán</button>
+</form>
+
+
+

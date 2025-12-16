@@ -1,0 +1,33 @@
+﻿@model List<CPhoneS.Models.CartItem>
+
+<h2>Chỉnh sửa giỏ hàng</h2>
+
+<form method="post" asp-action="SaveCartChanges" asp-controller="Cart">
+    <table class="table">
+        <thead>
+            <tr>
+                <th>Sản phẩm</th>
+                <th>Giá</th>
+                <th>Số lượng</th>
+                <th>Thao tác</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in Model)
+            {
+                <tr>
+                    <td>@item.Product.TenSp</td>
+                    <td>@item.Product.GiaSp.ToString("#,##0") VNĐ</td>
+                    <td>@item.Quantity</td>
+                    <td>
+                        <input type="checkbox" name="removeIds" value="@item.Product.MaSp" />
+                        Xóa
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+
+    <button type="submit" class="btn btn-danger">Lưu thay đổi</button>
+    <a href="@Url.Action("Index", "Cart")" class="btn btn-secondary">Hủy bỏ</a>
+</form>

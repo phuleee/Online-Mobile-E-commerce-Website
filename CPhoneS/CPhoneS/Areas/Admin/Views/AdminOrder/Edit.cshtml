@@ -1,0 +1,23 @@
+﻿2. **Views/AdminOrder/Edit.cshtml**
+
+```cshtml
+@model CPhoneS.Models.OrderDetails
+
+@{
+    ViewData["Title"] = "Sửa đơn hàng";
+    Layout = "~/Areas/Admin/Views/Shared/_Layout.cshtml";
+}
+
+<h1>Sửa đơn hàng</h1>
+
+<form asp-action="Edit">
+    <div class="form-group">
+        <label asp-for="Status" class="control-label">Trạng thái</label>
+        <input asp-for="Status" class="form-control" />
+        <span asp-validation-for="Status" class="text-danger"></span>
+    </div>
+    <input type="hidden" asp-for="OrderDetailId" />
+    <input type="submit" value="Lưu" class="btn btn-primary" /> |
+    <a asp-action="Index">Quay lại</a>
+</form>
+```

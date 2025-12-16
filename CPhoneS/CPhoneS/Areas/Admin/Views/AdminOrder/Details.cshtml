@@ -1,0 +1,38 @@
+﻿@model CPhoneS.Models.OrderDetails
+
+@{
+    ViewData["Title"] = "Chi tiết đơn hàng";
+    Layout = "~/Areas/Admin/Views/Shared/_Layout.cshtml";
+}
+
+<div style="background: white; color: black; padding: 20px; border-radius: 8px; box-shadow: 0 2px 6px rgb(0 0 0 / 0.1); font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">
+    <h2>Chi tiết đơn hàng #@Model.OrderDetailId</h2>
+    <hr />
+
+    <div class="mb-3">
+        <p><strong>Người đặt:</strong> @Model.UserName (@Model.UserPhone)</p>
+        <p><strong>Ngày đặt:</strong> @Model.OrderDate.ToString("dd/MM/yyyy")</p>
+        <p>
+            <strong>Trạng thái:</strong>
+            <span class="badge
+                @(Model.Status == "Chờ xử lý" ? "bg-warning" :
+                  Model.Status == "Đã xử lý" ? "bg-success" :
+                  Model.Status == "Đã huỷ" ? "bg-danger" : "bg-secondary")">
+                @Model.Status
+            </span>
+        </p>
+    </div>
+
+    <div class="mb-4">
+        <p><strong>Danh sách sản phẩm:</strong></p>
+        <pre style="background:#f8f9fa; padding:10px; border-radius:5px; color: black;">@Model.ProductList</pre>
+    </div>
+
+    <div class="mb-4">
+        <p><strong>Tổng tiền:</strong> <span class="fs-5 text-danger">@Model.TotalPrice.ToString("N0") đ</span></p>
+    </div>
+
+    <a asp-action="Index" class="btn btn-secondary">
+        <i class="bi bi-arrow-left"></i> Quay lại danh sách
+    </a>
+</div>
